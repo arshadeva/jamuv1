@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="jamu_bg">#FF04261E</color>
+    <color name="jamu_emerald">#FF0B4D3A</color>
+    <color name="jamu_sage">#FF9DB59A</color>
+    <color name="jamu_amber">#FFF2B84B</color>
+    <color name="jamu_icon_bg">#FF0B4D3A</color>
+</resources>
