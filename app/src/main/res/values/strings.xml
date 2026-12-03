@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Jamu</string>
+    <!-- Menimpa nama channel notifikasi bawaan Media3 -->
+    <string name="default_notification_channel_name">Pemutar Jamu</string>
+    <string name="island_a11y_desc">Hanya dipakai untuk menampilkan Jendela Mengambang dan Dynamic Island Jamu di atas aplikasi lain. Jamu tidak membaca layar, ketikan, atau data pribadimu.</string>
+    <string name="float_tile_label">Jamu mengambang</string>
+</resources>
